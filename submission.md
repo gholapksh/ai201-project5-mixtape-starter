@@ -128,5 +128,6 @@ I checked `get_activity_feed()` in the same file for side effects, since it's in
 ---
 
 ## Git Log Screenshot
+<img width="761" height="430" alt="Screenshot 2026-07-03 171424" src="https://github.com/user-attachments/assets/7cf97967-de8e-40ee-b7ce-e4c056f486f3" />
 
-<img width="956" height="512" alt="Screenshot 2026-07-03 175737" src="https://github.com/user-attachments/assets/3157ac56-ed12-4432-9ec3-20c212d2ae69" />
+
